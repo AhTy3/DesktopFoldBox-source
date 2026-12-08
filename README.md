@@ -1,3 +1,5 @@
+> 此仓库已迁移。请在 [AhTy3/DesktopFoldBox](https://github.com/AhTy3/DesktopFoldBox) 查看源码、反馈问题和下载 Windows 版本。
+
 # DesktopFoldBox
 
 桌面折叠收纳盒 —— 将文件拖入盒子，自动归类整理。
